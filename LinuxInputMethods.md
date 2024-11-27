@@ -1,0 +1,1 @@
+Adding Japanese Language Input to a bone dry i3 setup
