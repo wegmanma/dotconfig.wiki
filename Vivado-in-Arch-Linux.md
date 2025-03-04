@@ -1,0 +1,1 @@
+Vivado hard-links to libstdc++.so.6 and provides that by itself... but with newer kernels/libs, it breaks itself... replacing it with the system's own libstdc++ restores all the functionalities.
